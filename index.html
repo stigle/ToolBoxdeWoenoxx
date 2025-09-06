@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Woenox Toolbox</title>
+    <meta name="description" content="La boîte à outils ultime, moderne et rapide, par Woenox." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="/favicon.ico" />
+  </head>
+  <body>
+    <nav>
+      <span class="logo">Woenox Toolbox</span>
+      <button id="menuBtn" aria-label="Menu">&#9776;</button>
+      <ul id="navLinks">
+        <li><a href="#" data-page="home">Accueil</a></li>
+        <li><a href="#" data-page="tools">Outils</a></li>
+        <li><a href="#" data-page="about">À propos</a></li>
+      </ul>
+    </nav>
+    <main>
+      <!-- Landing page -->
+      <section id="homePage" class="page active">
+        <h1>Woenox Toolbox</h1>
+        <p>La boîte à outils ultime, moderne et rapide, par Woenox.</p>
+        <button class="main-btn" data-page="tools">Découvrir les outils</button>
+      </section>
+      <!-- Toolbox -->
+      <section id="toolsPage" class="page">
+        <h2>Outils disponibles</h2>
+        <div class="tools-list">
+          <button data-tool="currency">💱 Convertisseur de devises</button>
+          <button data-tool="password">🔒 Générateur de mots de passe</button>
+          <button data-tool="shorturl">🔗 Raccourcisseur d’URL</button>
+          <button data-tool="markdown">📝 Bloc-notes Markdown</button>
+          <button data-tool="jsonxmlcsv">🔄 JSON ↔ XML ↔ CSV</button>
+          <button data-tool="calculator">🧮 Calculatrice scientifique</button>
+          <button data-tool="image">🖼️ Éditeur d’images</button>
+          <button data-tool="todo">✅ Todo List</button>
+          <button data-tool="pomodoro">⏲️ Pomodoro</button>
+          <button data-tool="qrcode">🔳 Générateur de QR Code</button>
+          <button data-tool="textanalyzer">📝 Analyseur de texte</button>
+        </div>
+        <div id="toolContainer"></div>
+      </section>
+      <!-- About -->
+      <section id="aboutPage" class="page">
+        <h2>À propos</h2>
+        <p>Woenox Toolbox regroupe des outils pratiques pour tous, dans une interface moderne, rapide et sécurisée.</p>
+      </section>
+    </main>
+    <footer>
+      &copy; 2025 Woenox Toolbox &mdash; Design by Woenox
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
